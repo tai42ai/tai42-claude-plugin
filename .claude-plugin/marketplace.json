@@ -1,0 +1,15 @@
+{
+  "name": "tai42-claude-plugin",
+  "description": "Connect Claude Code to your tai42 deployment with an API key, or by signing in in the browser.",
+  "owner": {
+    "name": "tai42",
+    "email": "oss@tai42.ai"
+  },
+  "plugins": [
+    {
+      "name": "tai42",
+      "source": "./",
+      "description": "Connect Claude Code to your tai42 deployment with an API key, or by signing in in the browser."
+    }
+  ]
+}

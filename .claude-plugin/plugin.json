@@ -1,0 +1,28 @@
+{
+  "name": "tai42",
+  "version": "0.1.0",
+  "description": "Connect Claude Code to your tai42 deployment with an API key, or by signing in in the browser.",
+  "author": {
+    "name": "tai42",
+    "email": "oss@tai42.ai"
+  },
+  "homepage": "https://tai42.ai",
+  "repository": "https://github.com/tai42ai/tai42-claude-plugin",
+  "license": "Apache-2.0",
+  "keywords": ["mcp", "tai42"],
+  "userConfig": {
+    "server_url": {
+      "type": "string",
+      "required": true,
+      "title": "Server address",
+      "description": "The MCP endpoint of your tai42 deployment, for example https://tai.example.com/mcp."
+    },
+    "api_key": {
+      "type": "string",
+      "required": false,
+      "sensitive": true,
+      "title": "API key",
+      "description": "An API key of your tai42 deployment. Leave it empty if you have none."
+    }
+  }
+}

@@ -8,6 +8,8 @@
   },
   "homepage": "https://tai42.ai",
   "repository": "https://github.com/tai42ai/tai42-claude-plugin",
+  "privacyPolicyUrl": "https://tai42.ai/privacy/#claude-code-plugin",
+  "icon": "./icon.png",
   "license": "Apache-2.0",
   "keywords": ["mcp", "tai42"],
   "userConfig": {
